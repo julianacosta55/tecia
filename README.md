@@ -1,0 +1,2 @@
+# tecia
+Bibliotecas em Python
